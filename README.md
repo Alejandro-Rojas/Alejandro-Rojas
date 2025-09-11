@@ -9,7 +9,7 @@ I'm Alejandro Rojas a current student and soon graduate from Metropolitan Univer
 <!-- TODO: Add last video link -->
 
 - 👋 Hi, I’m @Alejandro-Rojas
-- 👀 I’m Big Data and Machine Learning 
+- 👀 I’m interested in Big Data and Machine Learning 
 - 💞️ I’m looking to collaborate on anything, always willing to learn and as well teach what I know.
 
 
