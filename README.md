@@ -1,101 +1,81 @@
 <p align="center"><img src="assets/primerlinx-banner.svg" alt="Alejandro Rojas — Software Engineer | Distributed Systems, Data Platforms and AI Infrastructure" width="100%"></p>
+
 <p align="center">
-  <a href="https://rojasalejandro.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/arojas-swe/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
-  <img alt="Colorado, USA" src="https://img.shields.io/badge/Colorado-USA-475569?style=flat-square">
+  <a href="https://rojasalejandro.com">Portfolio</a> · <a href="https://www.linkedin.com/in/arojas-swe/">LinkedIn</a> · Colorado, USA
 </p>
 
 ## About
 
-Software engineer with 5+ years of experience developing enterprise software, distributed data platforms, and infrastructure automation. Currently a Software Engineer II at Comcast, with an M.S. in Software Engineering from Drexel University.
+Software Engineer II at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
 
-Through **Primerlinx Lab**, I independently build and operate distributed infrastructure, AI inference services, and agentic systems.
+**Open to senior software engineering, platform engineering, distributed systems, data platform and AI infrastructure opportunities.** Based in Colorado; open to on-site, hybrid and remote roles.
 
-## Professional experience
+## Featured engineering work
 
-**Comcast · Software Engineer**
+### [PrimerBench](https://github.com/Alejandro-Rojas/primerbench)
 
-- Engineer distributed Trino/Starburst platforms across AWS and on-premises environments.
-- Develop software integrations, deployment automation, and platform capabilities.
-- Improve reliability through observability, incident response, and operational tooling.
-- Develop AI-enabled engineering tools and authentication workflows.
-- Mentor and onboard engineers.
+An independent Python project for reproducible LLM inference benchmarking and performance analysis across heterogeneous AI infrastructure.
 
-## Primerlinx Lab
+- Concurrent streaming benchmarks with latency, throughput and token usage measurements.
+- GPU telemetry, native inference engine metrics and interactive HTML reports.
+- Automated tests, CI workflow and documented benchmark methodology.
+- Ongoing development of model correctness and reasoning evaluation.
 
-Independent engineering environment focused on reliable, reproducible infrastructure and AI systems.
+[Source code](https://github.com/Alejandro-Rojas/primerbench) · [Measured inference study](https://github.com/Alejandro-Rojas/primerbench/blob/main/docs/experiments/initial-inference-study.md)
 
-| Engineering initiative | Focus |
-| :--- | :--- |
-| Infrastructure automation | Proxmox, Ansible, NetBox and service management |
-| AI inference | GPU-backed model serving, vLLM and model routing |
-| Agentic systems | MCP integrations, tool calling and AI-assisted operations |
-| ML engineering | GPU development environment, JupyterLab; expanding training and evaluation workflows |
-| Reliability | Monitoring, alerting, security and backups |
+### Primerlinx Lab
 
-### High-level architecture
+Independent engineering environment for distributed infrastructure, GPU inference, automation and reproducible ML experiments.
 
 [![Primerlinx Lab conceptual architecture](assets/primerlinx-architecture.svg)](projects/README.md)
 
-*Conceptual workload view; private operational details are excluded.*
+*Conceptual architecture; private operational details are excluded.*
 
-## Engineering case studies
-
-| Case study | Focus |
+| Case study | Engineering focus |
 | :--- | :--- |
 | [Infrastructure automation](projects/infrastructure.md) | Provisioning, inventory and service operations |
-| [AI inference infrastructure](projects/inference.md) | GPU serving, heterogeneous compute and benchmark design |
-| [Agentic systems](projects/agents.md) | MCP, tool boundaries and reliability |
+| [AI inference infrastructure](projects/inference.md) | GPU serving, heterogeneous compute and benchmarking |
+| [Agentic systems](projects/agents.md) | MCP integrations, tool boundaries and reliability |
 | [ML engineering](projects/ml.md) | GPU development and reproducible experiments |
-| [Distributed data platforms](projects/data.md) | Independent lakehouse reference design (planned) |
 | [Reliability and security](projects/reliability.md) | Monitoring, recovery and operational design |
+| [Distributed data platforms](projects/data.md) | Independent lakehouse reference design (planned) |
 
-**[Explore Primerlinx Lab →](projects/README.md)** · **[Python endpoint probe & tests →](examples/endpoint-probe/README.md)**
+[Explore Primerlinx Lab](projects/README.md) · [Python endpoint probe and tests](examples/endpoint-probe/README.md)
 
-## Selected public projects
+## Professional experience
 
-| Project | Description |
+**Comcast — Software Engineer II**
+
+- Develop enterprise software and distributed data-platform capabilities using Java, Python and SQL.
+- Engineer and operate Trino/Starburst infrastructure across 10 AWS and on-premises clusters.
+- Build deployment and infrastructure automation using GitHub Actions, Terraform, Ansible, Kubernetes and Helm.
+- Develop AI-enabled engineering tools, MCP integrations and authentication workflows.
+- Build enterprise data-platform integrations, including Snowflake connectivity.
+- Improve production reliability through observability, incident response and operational tooling.
+- Mentor and onboard engineers.
+
+## Additional software projects
+
+- [Software Studio Project](https://github.com/Alejandro-Rojas/SoftwareStudioProject) — Graduate team software project with a Python backend and Node.js monorepo.
+- [Time Series Forecasting](https://github.com/Alejandro-Rojas/time-series-forecasting)
+- [Algobot UI](https://github.com/Alejandro-Rojas/Algobot-UI) — Earlier algorithmic trading application.
+
+## Technical expertise
+
+| Domain | Technologies |
 | :--- | :--- |
-| [Software Studio Project](https://github.com/Alejandro-Rojas/SoftwareStudioProject) | Graduate team software project with a Python backend and Node.js monorepo. |
-| [Algobot UI](https://github.com/Alejandro-Rojas/Algobot-UI) | Earlier algorithmic trading application with web and command-line interfaces. |
+| Software engineering | Python, Java, SQL, APIs, Linux |
+| Cloud and platform engineering | AWS, Kubernetes, Terraform, Ansible, Docker, Helm, Proxmox |
+| Distributed data systems | Trino, Starburst, Apache Iceberg, Snowflake |
+| AI infrastructure | CUDA, vLLM, SGLang, MCP, LLM benchmarking and evaluation |
+| Reliability and delivery | Prometheus, Grafana, GitHub Actions, CI/CD |
 
-## Technical toolkit
+## Education
 
-**Software development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
-
-**Platform & data infrastructure**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Trino](https://img.shields.io/badge/Trino-DD00A1?style=flat-square)
-![Iceberg](https://img.shields.io/badge/Apache_Iceberg-2563EB?style=flat-square)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square)
-
-**AI systems & reliability**
-
-![vLLM](https://img.shields.io/badge/vLLM-475569?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-475569?style=flat-square)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## Education & direction
-
-**M.S. Software Engineering — Drexel University**
+**Drexel University — M.S. Software Engineering**
 
 Graduate studies in software architecture, artificial intelligence and machine learning, and software security.
 
-Currently expanding my expertise in inference performance, model evaluation, agent reliability, and reproducible ML infrastructure.
-
 ---
 
-<p align="center"><em>Building reliable systems, from distributed data platforms to AI infrastructure.</em></p>
+[Connect on LinkedIn](https://www.linkedin.com/in/arojas-swe/) · [Visit my portfolio](https://rojasalejandro.com)
