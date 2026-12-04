@@ -8,9 +8,11 @@
 
 Software Engineer II at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
 
-**Open to engineering opportunities in software development, AI/ML, distributed systems, and cloud and data engineering.**
+**Interested in software engineering opportunities across AI/ML, distributed systems, and scalable platforms.**
 
-Based in Colorado; open to on-site, hybrid, and remote roles.
+Based in Colorado · Open to on-site, hybrid, or remote roles.
+
+Always happy to discuss AI systems, LLM inference, agentic workflows, and software architecture. Let's connect on [LinkedIn](https://www.linkedin.com/in/arojas-swe/).
 
 ## Featured engineering work
 
@@ -50,9 +52,10 @@ Independent engineering environment for distributed infrastructure, GPU inferenc
 
 - **Platform scale:** Engineer and operate 10 distributed Trino/Starburst clusters across AWS and on-premises environments, supporting enterprise analytics and data access.
 - **Reliability:** Contributed to reducing mean time to recovery (MTTR) from approximately 3 hours to 1 hour (~67%) through observability, troubleshooting and operational improvements.
-- **Delivery automation:** Build and maintain automated deployment and upgrade workflows using GitHub Actions, Terraform, Ansible, Kubernetes and Helm, supporting weekly platform releases.
-- **AI enablement:** Drive development of Trino MCP integrations and AI-assisted query tooling to enable platform troubleshooting, documentation discovery and query optimization.
-- **Security and interoperability:** Automate OAuth authentication workflows and develop enterprise data-platform integrations, including Snowflake connectivity.
+- **Automation and CI/CD leadership:** Lead platform deployment automation and GitHub Actions workflow development, enabling repeatable weekly deployments and upgrades across cloud and on-premises environments using Terraform, Ansible, Kubernetes and Helm.
+- **AI engineering:** Contribute to the development of a production Trino UI featuring a query editor with user-delegated authentication, a RAG-powered onboarding assistant grounded in Confluence documentation, and an MCP-based query optimizer that respects individual user permissions. Own Trino MCP integration and OAuth issuer automation work.
+- **Security engineering:** Lead security automation initiatives, integrating vulnerability management and security controls into platform delivery workflows.
+- **Data interoperability:** Develop enterprise data-platform integrations, including Snowflake connectivity and delegated authentication workflows.
 - **Developer experience:** Automate platform onboarding and maintain technical documentation to reduce repetitive manual work and simplify adoption.
 - **Team enablement:** Mentor and onboard engineers, helping new team members understand platform architecture, deployment workflows and production operations.
 
