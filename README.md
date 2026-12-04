@@ -8,7 +8,9 @@
 
 Software Engineer II at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
 
-**Open to senior software engineering, platform engineering, distributed systems, data platform and AI infrastructure opportunities.** Based in Colorado; open to on-site, hybrid and remote roles.
+**Open to engineering opportunities across software development, artificial intelligence, machine learning, distributed systems, and cloud and data platforms, with an emphasis on technical ownership, innovation, and solving complex engineering challenges.**
+
+Based in Colorado; open to on-site, hybrid, and remote opportunities.
 
 ## Featured engineering work
 
