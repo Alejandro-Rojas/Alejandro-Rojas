@@ -6,7 +6,7 @@
 
 ## About
 
-Software Engineer II at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
+Software Engineer at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
 
 **Interested in software engineering opportunities across AI/ML, distributed systems, and scalable platforms.**
 
