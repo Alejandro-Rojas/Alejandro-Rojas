@@ -42,17 +42,17 @@ Independent engineering environment for distributed infrastructure, GPU inferenc
 
 [Explore Primerlinx Lab](projects/README.md) · [Python endpoint probe and tests](examples/endpoint-probe/README.md)
 
-## Professional experience
+## Professional experience & impact
 
 **Comcast — Software Engineer II**
 
-- Develop enterprise software and distributed data-platform capabilities using Java, Python and SQL.
-- Engineer and operate Trino/Starburst infrastructure across 10 AWS and on-premises clusters.
-- Build deployment and infrastructure automation using GitHub Actions, Terraform, Ansible, Kubernetes and Helm.
-- Develop AI-enabled engineering tools, MCP integrations and authentication workflows.
-- Build enterprise data-platform integrations, including Snowflake connectivity.
-- Improve production reliability through observability, incident response and operational tooling.
-- Mentor and onboard engineers.
+- **Platform scale:** Engineer and operate 10 distributed Trino/Starburst clusters across AWS and on-premises environments, supporting enterprise analytics and data access.
+- **Reliability:** Contributed to reducing mean time to recovery (MTTR) from approximately 3 hours to 1 hour (~67%) through observability, troubleshooting and operational improvements.
+- **Delivery automation:** Build and maintain automated deployment and upgrade workflows using GitHub Actions, Terraform, Ansible, Kubernetes and Helm, supporting weekly platform releases.
+- **AI enablement:** Drive development of Trino MCP integrations and AI-assisted query tooling to enable platform troubleshooting, documentation discovery and query optimization.
+- **Security and interoperability:** Automate OAuth authentication workflows and develop enterprise data-platform integrations, including Snowflake connectivity.
+- **Developer experience:** Automate platform onboarding and maintain technical documentation to reduce repetitive manual work and simplify adoption.
+- **Team enablement:** Mentor and onboard engineers, helping new team members understand platform architecture, deployment workflows and production operations.
 
 ## Additional software projects
 
