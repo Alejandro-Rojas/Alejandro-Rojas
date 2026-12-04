@@ -13,7 +13,7 @@ Through **Primerlinx Lab**, I independently build and operate distributed infras
 
 ## Professional experience
 
-**Comcast · Software Engineer II**
+**Comcast · Software Engineer**
 
 - Engineer distributed Trino/Starburst platforms across AWS and on-premises environments.
 - Develop software integrations, deployment automation, and platform capabilities.
