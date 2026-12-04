@@ -10,7 +10,7 @@ Software Engineer II at Comcast with 5+ years of software engineering experience
 
 **Interested in software engineering opportunities across AI/ML, distributed systems, and scalable platforms.**
 
-Based in Colorado · Open to on-site, hybrid, or remote roles.
+Based in Colorado
 
 Always happy to discuss AI systems, LLM inference, agentic workflows, and software architecture. Let's connect on [LinkedIn](https://www.linkedin.com/in/arojas-swe/).
 
