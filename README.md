@@ -1,5 +1,4 @@
-<h1 align="center">Alejandro Rojas</h1>
-<p align="center"><strong>Software Engineer | Distributed Systems · Data Platforms · AI Infrastructure</strong></p>
+<p align="center"><img src="assets/primerlinx-banner.svg" alt="Alejandro Rojas — Software Engineer | Distributed Systems, Data Platforms and AI Infrastructure" width="100%"></p>
 <p align="center">
   <a href="https://rojasalejandro.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/arojas-swe/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
@@ -36,20 +35,22 @@ Independent engineering environment focused on reliable, reproducible infrastruc
 
 ### High-level architecture
 
-```mermaid
-flowchart TD
-    A["Developer interfaces / APIs"] --> B["AI orchestration"]
-    B --> C["Dual RTX 5090 · Inference"]
-    B --> D["GB10 · vLLM"]
-    E["RTX 3090 · ML development"]
-    C -.-> F["Infrastructure & operations"]
-    D -.-> F
-    E -.-> F
-    F --> G["Proxmox · Kubernetes · Ansible"]
-    F --> H["Storage · Monitoring · Security"]
-```
+[![Primerlinx Lab conceptual architecture](assets/primerlinx-architecture.svg)](projects/README.md)
 
-*Conceptual architecture, not a live network map. Public case studies are in development; operational runbooks remain private.*
+*Conceptual workload view; private operational details are excluded.*
+
+## Engineering case studies
+
+| Case study | Focus |
+| :--- | :--- |
+| [Infrastructure automation](projects/infrastructure.md) | Provisioning, inventory and service operations |
+| [AI inference infrastructure](projects/inference.md) | GPU serving, heterogeneous compute and benchmark design |
+| [Agentic systems](projects/agents.md) | MCP, tool boundaries and reliability |
+| [ML engineering](projects/ml.md) | GPU development and reproducible experiments |
+| [Distributed data platforms](projects/data.md) | Independent lakehouse reference design (planned) |
+| [Reliability and security](projects/reliability.md) | Monitoring, recovery and operational design |
+
+**[Explore Primerlinx Lab →](projects/README.md)** · **[Python endpoint probe & tests →](examples/endpoint-probe/README.md)**
 
 ## Selected public projects
 
