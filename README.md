@@ -48,7 +48,7 @@ Independent engineering environment for distributed infrastructure, GPU inferenc
 
 ## Professional experience & impact
 
-**Comcast — Software Engineer II**
+**Comcast — Software Engineer**
 
 - **Platform scale:** Engineer and operate 10 distributed Trino/Starburst clusters across AWS and on-premises environments, supporting enterprise analytics and data access.
 - **Reliability:** Contributed to reducing mean time to recovery (MTTR) from approximately 3 hours to 1 hour (~67%) through observability, troubleshooting and operational improvements.
