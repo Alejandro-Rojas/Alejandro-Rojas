@@ -4,15 +4,44 @@
   <a href="https://rojasalejandro.com">Portfolio</a> · <a href="https://www.linkedin.com/in/arojas-swe/">LinkedIn</a> · Colorado, USA
 </p>
 
+> [!NOTE]
+> **Recruiters & Hiring Managers — Start Here**
+>
+> Explore my professional experience, career highlights and selected engineering work.
+>
+> [Recruiter overview](recruiters/README.md) · [Technical portfolio](engineering/README.md) · [Personal website](https://rojasalejandro.com) · [Contact / request résumé](https://www.linkedin.com/in/arojas-swe/)
+
 ## About
 
 Software Engineer at Comcast with 5+ years of software engineering experience and an M.S. in Software Engineering from Drexel University. I build enterprise software, distributed data platforms, infrastructure automation and AI-enabled engineering tools.
 
-**Interested in software engineering opportunities across AI/ML, distributed systems, and scalable platforms.**
+**Open to opportunities:** Senior Software Engineering · Distributed Systems · Platform & Data Engineering · AI Infrastructure & ML Platforms
 
-Based in Colorado
+| Professional experience | Platform scale | Reliability impact |
+| :--- | :--- | :--- |
+| 5+ years | 10 distributed clusters | ~67% MTTR reduction contributed to |
 
-Always happy to discuss AI systems, LLM inference, agentic workflows, and software architecture. Let's connect on [LinkedIn](https://www.linkedin.com/in/arojas-swe/).
+## Explore by interest
+
+| If you are... | Start here |
+| :--- | :--- |
+| A recruiter | [Career overview, impact and contact](recruiters/README.md) |
+| A hiring manager or interviewer | [Technical portfolio, evidence and engineering decisions](engineering/README.md) |
+| An engineer exploring my code | [PrimerBench](https://github.com/Alejandro-Rojas/primerbench) · [Python reference example](examples/endpoint-probe/README.md) |
+| Interested in systems architecture | [Primerlinx Lab case studies](projects/README.md) |
+
+## Professional experience & impact
+
+**Comcast — Software Engineer**
+
+- **Platform scale:** Engineer and operate 10 distributed Trino/Starburst clusters across AWS and on-premises environments, supporting enterprise analytics and data access.
+- **Reliability:** Contributed to reducing mean time to recovery (MTTR) from approximately 3 hours to 1 hour (~67%) through observability, troubleshooting and operational improvements.
+- **Automation and CI/CD leadership:** Lead platform deployment automation and GitHub Actions workflow development, enabling repeatable weekly deployments and upgrades across cloud and on-premises environments using Terraform, Ansible, Kubernetes and Helm.
+- **AI engineering:** Contribute to the development of a production Trino UI featuring a query editor with user-delegated authentication, a RAG-powered onboarding assistant grounded in Confluence documentation, and an MCP-based query optimizer that respects individual user permissions. Own Trino MCP integration and OAuth issuer automation work.
+- **Security engineering:** Lead security automation initiatives, integrating vulnerability management and security controls into platform delivery workflows.
+- **Data interoperability:** Develop enterprise data-platform integrations, including Snowflake connectivity and delegated authentication workflows.
+- **Developer experience:** Automate platform onboarding and maintain technical documentation to reduce repetitive manual work and simplify adoption.
+- **Team enablement:** Mentor and onboard engineers, helping new team members understand platform architecture, deployment workflows and production operations.
 
 ## Featured engineering work
 
@@ -45,19 +74,6 @@ Independent engineering environment for distributed infrastructure, GPU inferenc
 | [Distributed data platforms](projects/data.md) | Independent lakehouse reference design (planned) |
 
 [Explore Primerlinx Lab](projects/README.md) · [Python endpoint probe and tests](examples/endpoint-probe/README.md)
-
-## Professional experience & impact
-
-**Comcast — Software Engineer**
-
-- **Platform scale:** Engineer and operate 10 distributed Trino/Starburst clusters across AWS and on-premises environments, supporting enterprise analytics and data access.
-- **Reliability:** Contributed to reducing mean time to recovery (MTTR) from approximately 3 hours to 1 hour (~67%) through observability, troubleshooting and operational improvements.
-- **Automation and CI/CD leadership:** Lead platform deployment automation and GitHub Actions workflow development, enabling repeatable weekly deployments and upgrades across cloud and on-premises environments using Terraform, Ansible, Kubernetes and Helm.
-- **AI engineering:** Contribute to the development of a production Trino UI featuring a query editor with user-delegated authentication, a RAG-powered onboarding assistant grounded in Confluence documentation, and an MCP-based query optimizer that respects individual user permissions. Own Trino MCP integration and OAuth issuer automation work.
-- **Security engineering:** Lead security automation initiatives, integrating vulnerability management and security controls into platform delivery workflows.
-- **Data interoperability:** Develop enterprise data-platform integrations, including Snowflake connectivity and delegated authentication workflows.
-- **Developer experience:** Automate platform onboarding and maintain technical documentation to reduce repetitive manual work and simplify adoption.
-- **Team enablement:** Mentor and onboard engineers, helping new team members understand platform architecture, deployment workflows and production operations.
 
 ## Additional software projects
 
